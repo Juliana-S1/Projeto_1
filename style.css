@@ -1,0 +1,77 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+nav{
+    margin: 44px 0px 100px 76px;
+}
+header nav a{
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #989d9c;
+    text-decoration: none;
+    cursor: pointer;
+    margin-right: 23px;
+}
+header nav button{
+    width: 130px;
+    height: 41px;
+    border-radius: 20px;
+    border: none;
+    background-color: #311ff1c0;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #4b4f4f;
+}
+
+main .logo{
+    width: 568px;
+    height: 500px;
+    margin-left: 125px;
+    display: inline-block;
+}
+section{
+    display:inline-block;
+    margin-left: 44px;
+}
+main section h1{
+    font-weight: 900;
+    font-size: 100px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #515151;
+}
+main section h2{
+    font-weight: 500;
+    font-size: 58px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #515151;
+}
+main section p {
+    font-weight: 400;
+    font-size: 24px;
+    margin: 32px 0 65px 0px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #848484;
+    width: 515px;
+}
+main section button{
+    background-color: #ADFF00;
+    box-shadow: 1px 1px 10px black;
+    width: 239px;
+    height: 64px;
+    border: none;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
